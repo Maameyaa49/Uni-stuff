@@ -1,0 +1,39 @@
+/*Page transitions for a smoother navigation experience for the users*/
+
+.wrapper {
+  animation:transitionIn 0.75s;
+}
+
+@keyframes transitionIn {
+  from{
+   opacity: 0;
+   transform: rotateX(-10deg);
+  }
+
+  to{
+   opacity: 1;
+   transform: rotateX(0);
+  }
+}
+
+
+/*waving animation*/
+.waving {
+  animation-name: waving-animation;  
+  animation-duration: 3s;        
+  animation-iteration-count:infinite;
+  transform-origin: 70% 70%;       
+  display: inline-block;
+}
+  
+@keyframes waving-animation {
+  0% { transform: rotate( 0.0deg) }
+  10% { transform: rotate(14.0deg) }
+  20% { transform: rotate(-8.0deg) }
+  30% { transform: rotate(14.0deg) }
+  40% { transform: rotate(-8.0deg) }
+  50% { transform: rotate(10.0deg) }
+  60% { transform: rotate( 0.0deg) } 
+  100% { transform: rotate( 0.0deg) }
+}
+

@@ -1,0 +1,132 @@
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0%;
+}
+
+
+
+body {
+ background-color: #ffa126cc;
+ background-size: 40px 40px;
+ background-image:
+ linear-gradient(to right, rgb(0, 0, 0) 1px, transparent 1px),
+ linear-gradient(to bottom, rgb(0, 0, 0) 1px, transparent 1px);
+}
+
+
+ /*ABOUT ME*/
+.content {
+  border-radius: 5px;
+  background-color:white;
+  width: 600px;
+  padding: 40px;
+  box-shadow: 5px 5px ;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 160px;
+}
+
+h1 {
+ text-align: center;
+ font-family: monospace;
+}
+
+p {
+ font-size: 17px;
+ 
+}
+
+/*BUTTON*/
+button {
+ border-radius: 5px;
+ padding: 5px;
+ cursor: pointer;
+ border:black;
+ background-color:#be00b5;
+ color: white;
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+button:hover {
+ box-shadow: 0 3px 6px #ad24a7;
+}
+
+
+button:active {
+ transform: translateY(5px);
+}
+
+
+ /*NAVBAR*/
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  position: absolute;
+  top: 0;
+  right: 0; 
+}
+
+.navbar ul li {
+  padding: 10px;
+  letter-spacing: 3px;
+}
+   
+.navbar ul li a {
+  text-decoration: none;
+  padding: 6px 15px;
+  font-size: 18px;
+  background-color: white;
+  color: black;
+  box-shadow: 5px 5px black;
+  font-family: monospace;
+}
+    
+/*Current page color helps the user know what page they are on*/
+#Red {
+  background-color:rgb(207, 47, 47);
+  color: white;
+}
+
+
+/*NAVBAR HOVER ELEMENTS*/
+#Blue:hover {     
+  background-color: rgb(47, 175, 207);
+  color: white;
+  transition: 0.7s;
+}
+  
+#Red:hover {
+  background-color: rgb(207, 47, 47);
+  color: white;
+  transition: 0.7s;
+}
+
+#Green:hover {
+  background-color: rgb(92, 207, 47);
+  color: white;
+  transition: 0.7s;
+ }
+  
+
+/*MOBILE DEVICE*/
+@media screen and (max-width:600px){
+  .content {
+    width: 300px;
+  }
+  p {
+   font-size: 14px;
+  }
+
+  .navbar ul li a {
+    font-size: 14px; /*make font size smaller*/
+  }
+
+}

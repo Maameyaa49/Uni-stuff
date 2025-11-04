@@ -1,0 +1,118 @@
+* {
+ box-sizing: border-box;
+ margin: 0px;
+ padding: 0%;
+ font-family: monospace;
+}
+
+body{
+ background-color: #ffa126cc;
+ background-size: 40px 40px;
+ background-image:
+ linear-gradient(to right, rgb(0, 0, 0) 1px, transparent 1px),
+ linear-gradient(to bottom, rgb(0, 0, 0) 1px, transparent 1px);
+  
+}
+
+/*Gallery*/
+.gallery{
+  position:absolute;
+  justify-content: center;
+  align-items: center;
+  margin-top: 130px;
+  margin-left: 20px;
+  width: 98vw;
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(400px,300px));
+  column-gap: 10px;
+  row-gap: 40px;
+}
+
+img{
+ width:350px;
+ height: 350px;
+ object-fit: cover;
+ object-position: center;
+ border-radius: 15px;
+ border:solid white 6px;
+ box-shadow: 5px 5px;
+}
+
+img:hover{
+ border:solid rgb(0, 217, 255);
+ transform: scale(1.2);
+
+}
+
+
+
+/*NAVBAR*/
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  position: absolute;
+  top: 0;
+  right: 0; 
+}
+
+.navbar ul li {
+  padding: 10px;
+  letter-spacing: 3px;
+}
+
+
+.navbar ul li a {
+  text-decoration: none;
+  padding: 6px 15px;
+  font-size: 18px;
+  background-color: white;
+  color: black;
+  box-shadow: 5px 5px black;
+}
+
+
+/*Current page color helps the user know what page they are on*/
+#Green {
+  background-color: rgb(92, 207, 47);
+  color: white;
+}
+
+/*NAVBAR HOVER ELEMENTS*/
+#Blue:hover {     
+  background-color: rgb(47, 175, 207);
+  color: white;
+  transition: 0.7s;
+}
+
+#Red:hover {
+  background-color: rgb(207, 47, 47);
+  color: white;
+  transition: 0.7s;
+}
+
+#Green:hover {
+  background-color: rgb(92, 207, 47);
+  color: white;
+  transition: 0.7s;
+}
+
+
+/*Responsive*/
+@media screen and (max-width:600px){
+  img{
+   width:300px;
+   height: 300px;
+  }
+
+  .navbar ul li a{
+    font-size: 14px; /*make font size smaller*/
+  }
+
+  img:hover{
+   transform: scale(1.08);
+  }
+
+
+}

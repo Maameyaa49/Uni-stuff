@@ -1,0 +1,92 @@
+*{
+  font-family: monospace;
+}
+
+
+
+circle:hover {
+  cursor: pointer;
+  stroke-width: 2px !important;
+  opacity: 1 !important;
+}
+
+.tooltip {
+  position: absolute ;
+  text-align: center ;
+  top:10px ;
+  left:10px ;
+  width: 190px ;
+  padding: 10px;
+  background: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  border: solid;
+  border-radius: 10px;
+  pointer-events: none;
+  box-shadow: 0 3px 6px #000000;
+}
+
+
+text{
+  font-size: 15px;
+}
+
+
+
+h1{
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 150px;
+  text-decoration: underline;
+}
+
+
+
+
+.nav ul li{
+  list-style: none;
+
+}
+
+
+.nav ul li a{
+  text-decoration: none;
+  margin-top: 50px;
+  font-size: 16px;
+  
+  padding: 6px 15px;
+  background-color: rgb(240, 118, 4);
+  color: rgb(255, 255, 255);
+  box-shadow: 5px 5px black;
+}
+
+.nav ul li a:hover{
+  padding: 6px 20px;
+  font-size: 19px;
+
+}
+
+
+
+#scatter_plot{
+   display: flex;
+    justify-content: center;
+    animation:transitionIn 1s;
+}
+
+
+h1 {
+    animation:transitionIn 1s;
+  }
+  
+  @keyframes transitionIn {
+    from{
+     opacity: 0;
+     transform: rotateX(-10deg);
+    }
+  
+    to{
+     opacity: 1;
+     transform: rotateX(0);
+    }
+  }
+  

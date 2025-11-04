@@ -1,0 +1,147 @@
+Country,Happiness_score,Continent ,groupID,GDP
+Finland,7.821,Europe,1,48685.24539
+Denmark,7.636,Europe,1,61476.59693
+Iceland,7.557,Europe,1,63644.01827
+Switzerland,7.512,Europe,1,86918.64829
+Netherlands,7.415,Europe,1,53333.65757
+Luxembourg*,7.404,Europe,1,117181.6466
+Sweden,7.384,Europe,1,53574.55264
+Norway,7.365,Europe,1,66870.73073
+Israel,7.364,Europe,1,47033.58655
+New Zealand,7.2,oceania,4,43972.13057
+Austria,7.163,Europe,1,48105.63198
+Australia,7.162,oceania,4,55822.71285
+Ireland,7.041,Europe,1,86250.99415
+Germany,7.034,Europe,1,45908.72471
+Canada,7.025,America,2,43559.71009
+United States,6.977,America,2,63122.59415
+United Kingdom,6.943,Europe,1,40718.22181
+Czechia,6.92,Europe,1,22910.62894
+Belgium,6.805,Europe,1,45028.32341
+France,6.687,Europe,1,38958.60342
+Bahrain,6.647,Asia,3,19925.0016
+Slovenia,6.63,Europe,1,25777.39672
+Costa Rica,6.582,America,2,12076.80596
+United Arab Emirates,6.576,Asia,3,36284.54791
+Saudi Arabia,6.523,Asia,3,20110.31532
+Taiwan Province of China,6.512,Asia,3,37473.75326
+Singapore,6.48,Asia,3,58114.24535
+Romania,6.477,Europe,1,12928.58066
+Spain,6.476,Europe,1,27408.6349
+Uruguay,6.474,America,2,15438.40139
+Italy,6.467,Europe,1,31238.04835
+Kosovo,6.455,Europe,1,4368.143129
+Malta,6.447,Europe,1,4368.143129
+Lithuania,6.446,Europe,1,20771.84218
+Slovakia,6.391,Europe,1,19263.63752
+Estonia,6.341,Europe,1,23105.52339
+Panama,6.309,America,2,12269.04588
+Brazil,6.293,America,2,6796.844058
+Guatemala*,6.262,America,2,4331.686958
+Kazakhstan,6.234,Europe,1,9111.410501
+Cyprus,6.221,Asia,3,28133.07116
+Latvia,6.18,Europe,1,17870.51032
+Serbia,6.178,Europe,1,7655.695885
+Chile,6.172,America,2,13231.70964
+Nicaragua,6.165,America,2,1905.255197
+Mexico,6.128,America,2,8325.571218
+Croatia,6.125,Europe,1,13934.24196
+Poland,6.123,Europe,1,15764.10583
+El Salvador,6.12,America,2,3798.634701
+Kuwait*,6.106,Asia,3,24809.03963
+Hungary,6.086,Europe,1,16128.65166
+Mauritius,6.071,Africa,5,8586.942672
+Uzbekistan,6.063,Asia,3,1724.187748
+Japan,6.039,Asia,3,39989.72551
+Honduras,6.022,America,2,2405.734997
+Portugal,6.016,Europe,1,22413.03984
+Argentina,5.967,America,2,8475.729582
+Greece,5.948,Europe,1,18117.07026
+South Korea,5.935,Asia,3,
+Philippines,5.904,Asia,3,3298.830062
+Thailand,5.891,Asia,3,7189.047989
+Moldova,5.857,Europe,1,
+Jamaica,5.85,America,2,4664.519718
+Kyrgyzstan,5.828,Asia,3,1185.730193
+Belarus*,5.821,Europe,1,6377.055432
+Colombia,5.781,America,2,5332.77279
+Bosnia and Herzegovina,5.768,Europe,1,6035.475569
+Mongolia,5.761,Asia,3,4007.31128
+Dominican Republic,5.737,America,2,7268.188603
+Malaysia,5.711,Asia,3,10401.7932
+Bolivia,5.6,America,2,6035.475569
+China,5.585,Asia,3,10228.97056
+Paraguay,5.578,America,2,4949.74413
+Peru,5.559,America,2,6162.698252
+Montenegro,5.547,Europe,1,7625.722017
+Ecuador,5.533,America,2,5600.39152
+Vietnam,5.485,Asia,3,2785.724225
+Turkmenistan*,5.474,Asia,3,7103.921926
+North Cyprus*,5.467,Asia,3,28133.07116
+Russia,5.459,Europe,1,10165.50597
+Hong Kong S.A.R. of China,5.425,Asia,3,46611.39104
+Armenia,5.399,Asia,3,4266.005479
+Tajikistan,5.377,Asia,3,838.4510158
+Nepal,5.377,Asia,3,1135.287957
+Bulgaria,5.371,Europe,1,10058.07741
+Libya*,5.33,Africa,5,4242.767174
+Indonesia,5.24,Asia,3,3869.58852
+Ivory Coast,5.235,Africa,5,
+North Macedonia,5.199,Europe,1,
+Albania,5.199,Europe,1,5180.914198
+South Africa,5.194,Africa,5,5094.384038
+Azerbaijan*,5.173,Asia,3,4202.232239
+Gambia*,5.164,Africa,5,757.4124411
+Bangladesh,5.155,Asia,3,2000.640157
+Laos,5.14,Asia,3,
+Algeria,5.122,Africa,5,3367.963003
+Liberia*,5.122,Africa,5,490.5191239
+Ukraine,5.084,Europe,1,3557.477356
+Congo,5.075,Africa,5,1830.382491
+Morocco,5.06,Africa,5,3108.175374
+Mozambique,5.048,Africa,5,448.8438913
+Cameroon,5.048,Africa,5,1502.328062
+Senegal,5.046,Africa,5,1457.990727
+Niger*,5.003,Africa,5,567.6696968
+Georgia,4.973,Asia,3,3983.689756
+Gabon,4.958,Africa,5,6789.392632
+Iraq,4.941,Asia,3,4145.863967
+Venezuela,4.925,America,2,3740.287361
+Guinea,4.891,Africa,5,1179.48889
+Iran,4.888,Asia,3,
+Ghana,4.872,Africa,5,2205.526086
+Turkey,4.744,Asia,3,8538.131926
+Burkina Faso,4.67,Africa,5,830.9253369
+Cambodia,4.64,Asia,3,1512.728288
+Benin,4.623,Africa,5,1254.212589
+Comoros*,4.609,Africa,5,1420.651905
+Uganda,4.603,Africa,5,846.1164807
+Nigeria,4.552,Africa,5,2085.474061
+Kenya,4.543,Africa,5,1878.581192
+Tunisia,4.516,Africa,5,3318.333356
+Pakistan,4.516,Asia,3,1167.216496
+Palestinian Territories*,4.483,Europe,1,
+Mali,4.479,Africa,5,855.8631881
+Namibia,4.459,Africa,5,4215.170141
+"Eswatini, Kingdom of*",4.396,Africa,5,
+Myanmar,4.394,Asia,3,1291.748968
+Sri Lanka,4.362,Asia,3,3767.606655
+Madagascar*,4.339,Africa,5,469.7663095
+Egypt,4.288,Africa,5,3608.842256
+Chad*,4.251,Africa,5,679.0672838
+Ethiopia,4.241,Africa,5,840.3619301
+Yemen*,4.197,Asia,3,937.3827451
+Mauritania*,4.153,Africa,5,1702.487691
+Jordan,4.152,Africa,5,4282.721671
+Togo,4.112,Africa,5,863.1447299
+India,3.777,Asia,3,1930.971218
+Zambia,3.76,Africa,5,985.1327876
+Malawi,3.75,Africa,5,614.8676047
+Tanzania,3.702,Africa,5,10766.78669
+Sierra Leone,3.574,Africa,5,474.6920622
+Lesotho*,3.512,Africa,5,1061.265715
+Botswana*,3.471,Africa,5,6710.960147
+Rwanda*,3.268,Africa,5,797.7054035
+Zimbabwe,2.995,Africa,5,1465.845054
+Lebanon,2.955,Asia,3,9310.161925
+Afghanistan,2.404,Asia,3,508.4537219

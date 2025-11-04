@@ -1,0 +1,152 @@
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0%;
+font-family:monospace;
+}
+
+
+body {
+ background-color: #ffa126cc;
+ background-size: 40px 40px;
+ background-image:
+ linear-gradient(to right,#000000cc 1px, transparent 1px),/*inspired by cool grid aesthetics*/
+ linear-gradient(to bottom, #000000cc 1px, transparent 1px);
+}
+
+/*TITLE*/
+
+.words {
+  position:relative;
+  text-transform: uppercase;
+  color: black;
+  font-family: fantasy;
+  text-shadow: 
+  2px 2px rgb(51, 5, 5),
+  4px 4px rgb(51, 5, 5),
+  6px 6px rgb(51, 5, 5);
+}
+
+.title_1 {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top:90px;
+  font-size: 80px;
+}
+
+
+.title {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  font-size: 60px;
+}
+
+
+.words {
+  padding: 3px 7px;
+  margin: 10px;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 5px 5px black;
+  
+    
+}
+
+/*WORD COLOURS*/
+
+#one {
+  color: #ff2a2acc;
+}
+   
+#two {
+  color: rgb(22, 150, 39);
+}
+   
+#three {
+  color: rgb(194, 100, 237);
+}
+   
+#four {
+  color: rgb(15, 83, 209);
+}
+   
+
+#five {
+  color: rgb(247, 105, 152);
+}
+
+
+/*NAVBAR*/
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  position: absolute;
+  top: 0;
+  right: 0; 
+}
+
+.navbar ul li {
+  padding: 10px;
+  letter-spacing: 3px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  font-size: 18px;
+  padding: 6px 15px;
+  background-color: white;
+  color: black;
+  box-shadow: 5px 5px black;
+
+}
+
+
+/*Current page color helps the user know what page they are on*/
+#Blue {
+  background-color: rgb(47, 175, 207);
+  color: white;
+}
+
+
+/*NAVBAR HOVER ELEMENTS*/
+#Blue:hover {     
+  background-color: rgb(47, 175, 207);
+  color: white;
+  transition: 0.7s;
+}
+
+#Red:hover {
+  background-color: rgb(207, 47, 47);
+  color: white;
+  transition: 0.7s;
+  }
+  
+#Green:hover {
+  background-color: rgb(92, 207, 47);
+  color: white;
+  transition: 0.7s;
+}
+
+@media screen and (max-width:600px) {
+  .navbar ul li a {
+    font-size: 14px; 
+  }
+
+  .title_1 {
+    font-size: 50px;
+  }  
+
+  .title {
+    font-size: 40px;
+  }
+
+  
+}
+  

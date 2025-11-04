@@ -1,0 +1,2 @@
+# Task 2 Image magnification
+Unfortunately for this task I struggled quite a bit due to this I could not get a working piece of work that has met the brief. I think the area in which I struggled was finding the offset for mouse x and mouse Y then using a nested loop to find the pixels, something I will spend more time going over and learning. I did not want to submit nothing so I have uploaded merely my starting point from which I was trying to work from. 
